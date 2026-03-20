@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  /* Primary - Mint/Green */
+  --color-primary: #00684f;
+  --color-primary-dim: #005b45;
+  --color-primary-container: #89f0cb;
+  --color-on-primary: #c6ffe7;
+  --color-on-primary-container: #005a44;
+
+  /* Secondary - Pink */
+  --color-secondary: #75525b;
+  --color-secondary-dim: #684650;
+  --color-secondary-container: #ffd1dc;
+  --color-on-secondary: #ffeff1;
+  --color-on-secondary-container: #66454e;
+
+  /* Tertiary - Lavender */
+  --color-tertiary: #595a6b;
+  --color-tertiary-dim: #4d4f5f;
+  --color-tertiary-container: #e6e6fa;
+  --color-on-tertiary: #f3f1ff;
+  --color-on-tertiary-container: #525464;
+
+  /* Surfaces */
+  --color-background: #fcf6e3;
+  --color-surface: #fcf6e3;
+  --color-surface-dim: #dbd5bc;
+  --color-surface-container: #eee8d3;
+  --color-surface-container-high: #e9e3cc;
+  --color-surface-container-highest: #e3ddc5;
+  --color-surface-container-low: #f7f1dc;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-variant: #e3ddc5;
+
+  /* On Surface */
+  --color-on-surface: #312f23;
+  --color-on-surface-variant: #5f5c4d;
+  --color-outline: #7a7768;
+  --color-outline-variant: #b2ad9c;
+
+  /* Error */
+  --color-error: #b31b25;
+  --color-error-container: #fb5151;
+
+  /* Inverse */
+  --color-inverse-surface: #100e05;
+  --color-inverse-on-surface: #a19d8c;
+  --color-inverse-primary: #98ffd9;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
